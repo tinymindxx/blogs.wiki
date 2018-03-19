@@ -9,7 +9,6 @@
 ![image](https://user-images.githubusercontent.com/5286725/37567472-7b0b6dae-2b02-11e8-926c-7383d074e2e9.png)
 
 
-
 ## RNN算法实现(Tensorflow版本)
 ```python
 import tensorflow as tf
@@ -159,6 +158,7 @@ plt.show()
 
 ## RNN算法实现 (Numpy版本)
 
+### RNN反向传播
 
 
 ## 参考
